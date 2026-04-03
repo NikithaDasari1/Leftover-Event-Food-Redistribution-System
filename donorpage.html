@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Leftover Food Donation</title>
+    <link rel="stylesheet" href="donorpage.css" />
+</head>
+<body>
+    <header class="header">
+        <nav>
+            <div class="logo"> <!-- You can add a logo here --> </div>
+            <div class="nav-links">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="event-form-container">
+        <form id="eventForm" method="POST" action="donor.php">
+            <label for="eventName">Event Name</label>
+            <input type="text" id="eventName" name="eventName" required />
+
+            <label for="eventDate">Event Date</label>
+            <input type="date" id="eventDate" name="eventDate" required />
+
+            <label for="eventLocation">Event Location</label>
+            <input type="text" id="eventLocation" name="eventLocation" required />
+
+            <label for="eventDescription">Event Description</label>
+            <textarea id="eventDescription" name="eventDescription" required></textarea>
+
+            
+            <button id="save-event-btn" class="save-btn">Save Event Details</button>
+
+        </form>
+        <div id="confirmationMessage"></div>
+      
+    </div>
+
+    <div class="food-container">
+        <h2>Available Food Items</h2>
+        <div id="availableFoodGrid" class="food-grid"></div>
+    </div>
+
+    <div class="food-container">
+        <h2>Leftover Food List</h2>
+        <div id="leftoverFoodGrid" name="foodList" class="food-grid" action="donor.php" method="POST"></div>
+    </div>
+
+    <button id="sendRequestButton">Send Request</button>
+
+    <div class="ngo-container">
+        <h2>Find Nearby NGOs</h2>
+        <input type="text" id="searchBar" placeholder="Search NGOs by location..." />
+        <div id="ngoGrid" class="ngo-grid"></div>
+    </div>
+
+    <div id="donorStatus"></div>
+
+
+    <section class="ngo-grid" id="ngoContainer" style="display: none;">
+  <div class="ngo-card" data-location="Hyderabad">
+    <img src="images/ngo1.png" alt="NGO Image" />
+    <h3>Helping Hands NGO</h3>
+    <p>Hyderabad - Food, Shelter, Support</p>
+    <div class="hover-popup">
+      <button onclick="sendRequest('Helping Hands NGO')">Send Request</button>
+    </div>
+  </div>
+
+  <div class="ngo-card" data-location="Bangalore">
+    <img src="images/ngo2.png" alt="NGO Image" />
+    <h3>Hope Trust</h3>
+    <p>Bangalore - Education, Meals, Rehab</p>
+    <div class="hover-popup">
+      <button onclick="sendRequest('Hope Trust')">Send Request</button>
+    </div>
+  </div>
+
+  <!-- Add more NGOs as needed -->
+</section>
+
+    <div class="popup" id="ngoPopup">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup()">&times;</span>
+      <h2 id="ngoName">NGO Name</h2>
+      <p id="ngoAbout">About the NGO</p>
+      <p id="ngoFeedback">Feedback/Articles</p>
+      <p id="ngoContact">Contact: contact@example.com</p>
+      <button onclick="sendRequest()">Send Request</button>
+    </div>
+  </div>
+
+    <script src="donorpage.js"></script>
+</body>
+</html>

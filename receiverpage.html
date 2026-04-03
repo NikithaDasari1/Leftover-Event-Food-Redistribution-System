@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NGO Receiver Page</title>
+  <link rel="stylesheet" href="receiverpage.css" />
+</head>
+<body>
+  <section class="header">
+    <nav>
+      <!-- <img src="images/logoshoping" alt="Logo" /> -->
+      <div class="nav-links">
+        <ul>
+          <li><a href="home.html" style="text-decoration:none; color: aliceblue;">HOME</a></li>
+          <li><a href="aboutus.html" style="text-decoration:none; color: aliceblue;">ABOUT</a></li>
+          <li><a href="contactus.html" style="text-decoration:none; color: aliceblue;">CONTACT</a></li>
+        </ul>
+      </div>
+    </nav>
+  </section>
+
+  <div class="container">
+    <h1>NGO Food Donation Requests</h1>
+    <div id="donationRequests"></div>
+  </div>
+<div id="requestsContainer"></div>
+
+  <div id="acceptSection" style="display:none;">
+  <button id="acceptRequestBtn">Accept Donor Request</button>
+  <h3>Send Request to Volunteer</h3>
+  <label>Enter Your Location:</label>
+  <input type="text" id="receiverLocation" placeholder="Your location" />
+  <button id="sendToVolunteerBtn">Send to Volunteer</button>
+</div>
+
+<div id="statusMsg"></div>
+
+
+  <div class="volunteer-container">
+    <h2>Search for Volunteers Nearby</h2>
+    <input type="text" id="volunteerSearchBar" placeholder="Enter your location here" />
+    <div id="volunteerList"></div>
+    <!-- <button id="sendRequestToVolunteers" disabled>Send Request to Volunteers</button> -->
+    <button id="sendRequestToVolunteers" >Send Request to Volunteers</button>
+  </div>
+
+  <script src="receiverpage.js"></script>
+
+
+<!-- Modal to confirm sending donor details -->
+<div id="sendRequestModal" class="modal hidden">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <h3>Confirm Donor Details</h3>
+    <div id="donor-details-preview"></div>
+    <button id="confirmSendRequest">Send Request</button>
+  </div>
+</div>
+
+
+<!-- <input type="text" id="eventLocation" placeholder="Enter event location">
+<input type="text" id="donorContact" placeholder="Enter your contact number">
+<button id="sendVolunteerRequestBtn">Send Request to Volunteer</button>
+ -->
+
+
+</body>
+</html>

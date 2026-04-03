@@ -1,0 +1,296 @@
+/* General body and background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url("images/donarBackground.css.jpg");
+  background-size: cover;
+  background-position: top;
+  text-align: center;
+  color: rgb(145, 96, 23);
+  min-height: 100vh;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.429);
+  z-index: -1;
+}
+
+/* Header nav */
+.header {
+  min-height: 1vh;
+  width: 100%;
+  position: relative;
+}
+
+nav {
+  display: flex;
+  padding: 2% 6%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+
+.nav-links ul li {
+  list-style: none;
+  display: inline-block;
+  padding: 8px 12px;
+  position: relative;
+  color: rgb(246, 249, 252);
+  font-size: 25px;
+  margin-left: 12px;
+}
+
+.nav-links ul li::after {
+  content: "";
+  width: 0%;
+  height: 4px;
+  background: #f4b836;
+  display: block;
+  margin: auto;
+  transition: 0.5s;
+}
+
+.nav-links ul li:hover::after {
+  width: 100%;
+}
+
+/* Donation Requests container */
+.container {
+  width: 80%;
+  max-width: 700px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+  margin: 20px auto;
+  animation: fadeIn 1s ease-in-out;
+  color: #4a3e1a;
+}
+
+#donationRequests {
+  margin-top: 20px;
+  text-align: left;
+  font-size: 16px;
+}
+
+/* Volunteer search container */
+.volunteer-container {
+  width: 80%;
+  max-width: 700px;
+  background: white;
+  padding: 20px;
+  margin: 40px auto;
+  border-radius: 12px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: #4a3e1a;
+}
+
+.volunteer-container h2 {
+  margin-bottom: 10px;
+}
+
+/* Search input */
+#volunteerSearchBar {
+  width: 80%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+/* Volunteer list grid */
+#volunteerList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Volunteer card */
+.volunteer-card {
+  background: #ffd166;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  color: #4a3e1a;
+}
+
+.volunteer-card:hover {
+  transform: scale(1.05);
+  background: #ffb830;
+}
+
+.volunteer-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+/* Send Request button */
+#sendRequestToVolunteers {
+  background: #ff9900;
+  color: white;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#sendRequestToVolunteers:disabled {
+  background: #d3a04a;
+  cursor: not-allowed;
+}
+
+#sendRequestToVolunteers:hover:not(:disabled) {
+  background: #e68a00;
+}
+
+
+#acceptSection {
+  margin-top: 20px;
+  padding: 10px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px #ccc;
+}
+
+#acceptSection input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+#acceptSection button {
+  background: #d17a22;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+#acceptSection button:hover {
+  background: #b7651f;
+}
+
+#statusMsg {
+  margin-top: 20px;
+  font-weight: bold;
+  color: green;
+}
+
+
+#requestsContainer {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.request-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: box-shadow 0.3s ease;
+}
+
+.request-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.request-card h3 {
+  margin-top: 0;
+  color: #333;
+  font-size: 1.2em;
+}
+
+.request-card p {
+  margin: 6px 0;
+  color: #555;
+}
+
+.food-list {
+  margin: 10px 0;
+  padding-left: 20px;
+}
+
+.food-list li {
+  margin-bottom: 4px;
+  color: #444;
+}
+
+.accept-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #28a745; /* green */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.accept-btn:hover {
+  background-color: #218838;
+}
+
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.hidden {
+  display: none;
+}
+
+.close {
+  float: right;
+  cursor: pointer;
+  font-size: 20px;
+}

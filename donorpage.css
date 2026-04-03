@@ -1,0 +1,328 @@
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("images/donarBackground.css.jpg");
+    background-size: cover;
+    background-position: top;
+    text-align: center;
+    color: rgb(145, 96, 23);
+    height: 200%;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 200%;
+    background: rgba(0, 0, 0, 0.429);
+    z-index: -1;
+}
+
+.header {
+    min-height: 1vh;
+    width: 100%;
+    position: relative;
+}
+
+nav {
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+    color: rgb(246, 249, 252);
+    text-decoration: none;
+    font-size: 25px;
+    margin-left: 12px;
+    cursor: pointer;
+}
+
+.nav-links ul li::after {
+    content: '';
+    width: 0%;
+    height: 4px;
+    background: #f4b836;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.nav-links ul li:hover::after {
+    width: 100%;
+}
+
+/* Event Details Form Container */
+.event-form-container {
+    background: #ffffff;
+    padding: 30px;
+    margin-top: 15px;
+    width: 679px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Form labels */
+.event-form-container label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #555;
+}
+
+/* Form input fields */
+.event-form-container input,
+.event-form-container textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Textarea styling */
+.event-form-container textarea {
+    resize: none;
+    height: 100px;
+}
+
+/* Submit button */
+.event-form-container button {
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.event-form-container button:hover {
+    background-color: #45a049;
+}
+
+/* Confirmation message */
+#confirmationMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.food-container {
+    width: 80%;
+    max-width: 700px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    margin: 20px auto;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Food Grid */
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Food Card */
+.food-card {
+    background: #ffe599;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.food-card:hover {
+    transform: scale(1.05);
+}
+
+/* Food Card Image */
+.food-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Input and Button */
+.food-card input {
+    width: 80%;
+    padding: 5px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.food-card button {
+    background: #d17a22;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.food-card button:hover {
+    background: #b7651f;
+}
+
+/* Send Request Button */
+#sendRequestButton {
+    background: #ff9900;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 15px auto;
+    display: block;
+    max-width: 300px;
+}
+
+#sendRequestButton:hover {
+    background: #e68a00;
+}
+
+/* NGO Container */
+.ngo-container {
+    width: 80%;
+    max-width: 700px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    margin: 20px auto;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Search Bar */
+#searchBar {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* NGO Grid */
+.ngo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* NGO Card */
+.ngo-card {
+    background: #ffd166;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s;
+    cursor: pointer;
+    position: relative;
+}
+
+.ngo-card:hover {
+    transform: scale(1.05);
+}
+
+/* NGO Image */
+.ngo-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Donor Status */
+#donorStatus {
+    margin: 20px auto;
+    font-size: 18px;
+    font-weight: bold;
+    color: #4caf50;
+    max-width: 700px;
+    text-align: center;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+
+
+
+
+.popup {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+}
+
+.popup .close {
+  float: right;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+.no-result {
+  text-align: center;
+  color: #ffb347;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+
+
+.ngo-card {
+  background-color: var(--card-bg);
+  border-radius: 15px;
+  padding: 1rem;
+  text-align: center;
+  cursor: pointer;
+}
+
+.ngo-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}

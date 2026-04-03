@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="profiles.css">
+    <script defer src="profiles.js"></script>
+</head>
+<body>
+
+<div class="container">
+       <section class="header">
+        <nav>
+            <img scr="images/logoshoping">
+            <div class="nav-links">
+                <ul>
+                    <li><a style="text-decoration: none; color: aliceblue;" href="home.html">HOME</a></li>
+                    <li><a style="text-decoration: none; color: aliceblue;" href="aboutus.html">ABOUT</a></li>
+                    <li><a style="text-decoration: none; color: aliceblue;" href="contactus.html">CONTACT</a></li>
+                </ul>
+            </div>
+        </nav>
+    </section>
+        
+    <!-- <h2> CHOOSE YOUR PROFILE!</h2> -->
+    <div class="profiles">
+        
+        <div class="profile-box" onclick="redirectTo('donorpage.html')">
+            <input type="file" id="business-upload" accept="image/*" hidden>
+            <label for="business-upload" class="profile-img">
+                <img src="images/profile.jpg" alt="Business Icon" id="business-icon">
+            </label>
+            <div class="profile-text">DONOR PROFILE<br><br><br>
+            Leftover food from event?<br>Want to donate to NGOs nearby? <br><br>
+            click here to signup!</div>
+        </div>
+        <div class="profile-box" onclick="redirectTo('receiverpage.html')">
+            <input type="file" id="user-upload" accept="image/*" hidden>
+            <label for="user-upload" class="profile-img">
+                <img src="images/profile.jpg" alt="User Icon" id="user-icon">
+            </label>
+            <div class="profile-text">RECEIVER PROFILE <br><br><br>
+                want to receive donations <br> from near by events? <br>
+                click here to sign up as a receiver!
+            </div>
+        </div>
+        <div class="profile-box" onclick="redirectTo('volunteer.html')">
+            <input type="file" id="volunteer-upload" accept="image/*" hidden>
+            <label for="volunteer-upload" class="profile-img">
+                <img src="images/profile.jpg" alt="Volunteer Icon" id="volunteer-upload">
+            </label>
+            <div class="profile-text">VOLUNTEER PROFILE <br><br><br>
+                want to help NGOs to receive donations? <br> <br>
+                click here to sign up as a volunteer!
+            </div>
+        </div>
+
+    </div>
+</div>
+</body>
+</html>

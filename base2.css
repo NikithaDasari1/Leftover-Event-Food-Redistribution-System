@@ -1,0 +1,342 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+.header{
+    min-height:100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(4, 9, 30, 0.77),rgba(8, 3, 9, 0.605)),url(images/homebackground.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+nav img{
+    width: 150px;
+}
+.nav-links ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+.nav-links ul li {
+    color:rgb(246, 249, 252);
+    text-decoration: none;
+    font-size: 19px;
+}
+.nav-links ul li::after {
+    content: '';
+    width: 0%;
+    height: 4px;
+    background:#f44336 ;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+.nav-links ul li:hover::after{
+    width: 100%;
+}
+.text-box{
+    width: 90%;
+    color: aliceblue;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%);
+    text-align: center;
+}
+.text-box h1{
+    font-size: 99px;
+}
+.text-box p{
+margin: 15px 0 45px;
+font-size: 24px;
+color: rgb(223, 227, 234);
+}
+
+.search{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+}
+h1{
+
+    font-size: 36px;
+    font-weight: 600;
+}
+p{
+    color: rgb(0, 4, 7);
+    font-size: 19px;
+    font-weight: 300;
+    line-height: 23px;
+    padding: 10px;
+}
+
+.row{
+    margin-top: 5%;
+    display:flex;
+    justify-content: space-between;
+}
+.search-col{
+    flex-basis: 31%;
+    background: #f45c3638;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    transition: 0.5s;
+}
+h3{
+    text-align: center;
+    font-weight: 600;
+    margin:10px 0;
+}
+.search-col:hover{
+box-shadow: 0 0 20px 0px rgba(0,0,0,0.2);
+}
+
+
+.searchp{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 60px;
+}
+.searchp-col{
+    flex-basis: 32%;
+    border-radius: 20px;
+    margin-bottom: 45px;
+    position: relative;
+    overflow: hidden;
+}
+.layer{
+    background: transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: 0.5s;
+}
+.layer:hover{
+    background: rgba(242, 87, 49, 0.605);
+}
+.layer h3{
+    width: 100%;
+    font-weight: 500;
+    color: aliceblue;
+    font-size: 26px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    opacity: 0;
+    transition: 0.5s;
+}
+.layer:hover h3{
+    bottom: 49%;
+    opacity: 1;
+}
+
+
+
+.footer{
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.footer h4{
+margin-bottom: 15px;
+margin-top: 20px;
+font-weight: 600;
+}
+.icons .fa{
+    color: rgba(17, 1, 1, 0.914);
+    margin: 0 9px;
+    cursor: pointer;
+    padding: 15px 0;
+    font-size: small;
+    
+}
+.sub-header{
+    height: 60vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(117, 140, 235, 0.355),rgba(136, 68, 149, 0.185)),url(images/donarBackground.css.jpg);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: rgba(219, 232, 242, 0.908);
+}
+
+
+
+
+.text-boxy h1{
+    font-size: 70px;
+    color: rgb(249, 248, 248);
+}
+
+.sub-header h1{
+    margin-top:150px;
+}
+.about-us{
+    width: 80%;
+    margin: auto;
+    padding-top:40px ;
+    padding-bottom: 20px;
+}
+.about-us p{
+    padding: 15px 0 25px;
+    font-weight: 350;
+}
+.sub-headerc{
+    height: 60vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(117, 140, 235, 0.355),rgba(136, 68, 149, 0.185)),url(images/donarBackground.css.jpg);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: rgba(219, 232, 242, 0.908);
+}
+.text-boxyz h1{
+    font-size: 70px;
+    color: rgb(239, 235, 235);
+}
+.sub-headerc h1{
+    margin-top:150px;
+}
+
+.contact-us{
+    width: 80%;
+    margin: auto;
+
+}
+
+.contact-col div{
+    display: flex;
+    align-items: center;
+    margin-top: 120px;
+    margin-bottom: 6px;
+
+}
+.contact-col div .fa{
+font-size: 30px;
+color: #f44336;
+margin-right: 30px;
+}
+.contact-col div p{
+    padding: 0;
+}
+.contact-col div h5{
+font-size: 28px;
+margin-bottom: 6px;
+color: #080100;
+font-weight: 400;
+}
+.sub-headercg{
+    height: 40vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(117, 140, 235, 0.355),rgba(136, 68, 149, 0.185)),url(images/grocery.jpg);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: rgba(219, 232, 242, 0.908);
+}
+.text-boxyg h1{
+    font-size: 70px;
+    color: rgb(11, 1, 1);
+}
+.sub-headercg h1{
+    margin-top:200px;
+}
+.sub-headercm{
+    height: 40vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(117, 140, 235, 0.355),rgba(136, 68, 149, 0.185)),url(images/iPhone.jpg);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: rgba(219, 232, 242, 0.908);
+}
+.text-boxym h1{
+    font-size: 70px;
+    color: rgb(11, 1, 1);
+}
+.sub-headercm h1{
+    margin-top:200px;
+}
+.sub-headerce{
+    height: 40vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(117, 140, 235, 0.355),rgba(136, 68, 149, 0.185)),url(images/elec.jpg);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: rgba(219, 232, 242, 0.908);
+}
+.text-boxye h1{
+    font-size: 70px;
+    color: rgb(11, 1, 1);
+}
+.sub-headerce h1{
+    margin-top:200px;
+}
+
+
+
+
+
+
+
+ 
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+}
+
+#search-container {
+    margin-bottom: 20px;
+}
+
+#sorting-container {
+    margin-bottom: 20px;
+}
+
+#productResults {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.product-card {
+    width: 200px;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}

@@ -1,0 +1,219 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("images/homebackground.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+    color: rgb(246, 246, 246);
+}
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 213%;
+    background: rgba(0, 0, 0, 0.585); 
+    z-index: -1;
+}
+
+.header{
+    min-height:1vh;
+    width: 100%;
+    position: relative;
+}
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-links ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+    
+}
+.nav-links ul li {
+    color:rgb(246, 249, 252);
+    text-decoration: none;
+    font-size: 25px;
+    
+}
+.nav-links ul li {
+    margin-left: 12px;
+}
+.nav-links ul li::after {
+    content: '';
+    width: 0%;
+    height: 4px;
+    background:#f4b836 ;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+.nav-links ul li:hover::after{
+    width: 100%;
+}
+/* Logo Styling */
+/*.logo {
+    width: 185px;
+    height: 185px;
+    border-radius: 50%;
+    margin: 25px auto;
+    display: block;
+}*/
+.logo {
+    width: 185px;
+    height: 185px;
+    border-radius: 50%;
+    margin: 19px auto;
+    transition: transform 0.3s ease-in-out;
+}
+
+.logo:hover {
+    transform: scale(1.2); /* Zoom in by 20% */
+}
+
+
+/* Hero Section */
+.hero {
+    margin-top: 50px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    font-size: 28px;
+}
+
+/* Information Boxes */
+.info {
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.info-box {
+    width: 350px;
+    margin: 20px;
+    padding: 20px;
+    background: rgba(245, 243, 243, 0.403);
+    border-radius: 10px;
+    animation: slideUp 1.5s ease-in-out;
+}
+.info-box p{
+    color: black;
+    font-size: 18px;
+}
+
+.info-box img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* Delayed Animation */
+.delay {
+    animation-delay: 0.4s;
+}
+
+/* Footer & Button */
+footer {
+    margin-top: 50px;
+    padding: 20px;
+}
+
+.login-btn {
+    padding: 24px 34px;
+    font-size: 22px;
+    border: none;
+    background: #ffbf00;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: #f8f7f5;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .nav-links ul li {
+        font-size: 18px;
+        padding: 6px 8px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 20px;
+    }
+
+    .info {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .info-box {
+        width: 90%;
+        margin: 10px;
+    }
+
+    .logo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .login-btn {
+        padding: 18px 28px;
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .nav-links ul li {
+        font-size: 16px;
+        padding: 4px 6px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .logo {
+        width: 120px;
+        height: 120px;
+    }
+
+    .login-btn {
+        padding: 16px 24px;
+        font-size: 16px;
+    }
+}
